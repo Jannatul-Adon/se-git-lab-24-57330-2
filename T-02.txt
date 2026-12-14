@@ -1,0 +1,4 @@
+Card Serial: T-02
+Feature: Broker Profile Management
+User Story: As a Middleman/Broker, I want to view and update my personal and professional information so that homeowners and tenants can see accurate details about my experience and agency.
+Acceptance Criteria: Profile displays broker's name, contact info, agency name, and experience; broker can edit and save updated details with validation.
